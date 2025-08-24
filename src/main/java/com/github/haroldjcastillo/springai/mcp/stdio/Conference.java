@@ -1,0 +1,5 @@
+package com.github.haroldjcastillo.springai.mcp.stdio;
+
+import java.util.List;
+
+public record Conference(String name, int year, String[] dates, String location, List<Session> sessions) {}
